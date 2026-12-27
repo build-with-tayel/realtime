@@ -2,6 +2,8 @@
 
 **Status:** Accepted for the educational implementation series.
 
+> **Note:** This ADR is an educational reference. It compares all eight options and their trade-offs, and the final decision is the reader's, based on their own workload. See [Revisit the decision](#revisit-the-decision) at the end.
+
 ## Context
 
 The eight repositories implement the same order tracker with .NET 11 and Expo. Orders progress through Placed, Preparing, OnTheWay and Delivered. The client needs to receive the latest status and version with a suitable level of latency, reliability, compatibility and operational cost.
